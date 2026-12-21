@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DALIL AI</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f8f4;
+  color: #244b38;
+  text-align: center;
+}
+header {
+  background: #176b49;
+  color: white;
+  padding: 35px 15px;
+}
+header h1 { font-size: 38px; }
+header p { font-size: 18px; }
+main { padding: 30px 18px; }
+.card {
+  background: white;
+  margin: 18px auto;
+  padding: 22px;
+  max-width: 480px;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px #00000012;
+}
+h2 { color: #176b49; }
+button {
+  background: #176b49;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 9px;
+  font-size: 17px;
+}
+footer {
+  background: #e4eee7;
+  padding: 20px;
+  margin-top: 30px;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>DALIL AI</h1>
+  <p>الرفيق الرقمي الذكي لضيوف الرحمن والمرشدين</p>
+</header>
+<main>
+  <div class="card">
+    <h2>مرحبا بكم في DALIL AI</h2>
+    <p>رفيقكم الذكي في رحلة الحج والعمرة.</p>
+    <p>نرافقكم بالمعلومة الصحيحة والإرشاد والتوجيه.</p>
+  </div>
+  <div class="card">
+    <h2>دليل الحاج والمعتمر</h2>
+    <p>تعرفوا على المناسك وأحكام الحج والعمرة خطوة بخطوة.</p>
+    <button>ابدأ رحلتك</button>
+  </div>
+  <div class="card">
+    <h2>دليل المرشد</h2>
+    <p>أدوات ومعلومات تساعد المرشد في خدمة ضيوف الرحمن.</p>
+    <button>اكتشف الخدمات</button>
+  </div>
+</main>
+<footer>
+  <p>في الجزائر نعدكم، وفي الحرمين نخدمكم</p>
+  <p>DALIL AI © 2026</p>
+</footer>
+</body>
+</html>
